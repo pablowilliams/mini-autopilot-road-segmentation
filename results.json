@@ -1,0 +1,20 @@
+{
+  "iou_road": 0.8670628950592032,
+  "iou_lane_marking": 0.49494200911550007,
+  "iou_undrivable": 0.9424308595004021,
+  "iou_movable": 0.5093260788114747,
+  "iou_my_car": 0.9694148457592443,
+  "mean_iou": 0.7566353376491649,
+  "pixel_accuracy": 0.9575901813271605,
+  "baseline_fixed_mask": {
+    "iou_road": 0.6638970957963222,
+    "iou_lane_marking": 0.0,
+    "iou_undrivable": 0.8827761563402269,
+    "iou_movable": 0.0,
+    "iou_my_car": 0.8682527217530418,
+    "mean_iou": 0.4829851947779182,
+    "pixel_accuracy": 0.8922108892746914
+  },
+  "n_train": 850,
+  "n_test": 150
+}
